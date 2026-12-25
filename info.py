@@ -19,7 +19,7 @@ API_ID = int(environ.get('API_ID', '21757905'))
 API_HASH = environ.get('API_HASH', '5631e91f55477ccbe38e373643dd11ae')
 BOT_TOKEN = environ.get('BOT_TOKEN', "8416114499:AAHjGStRvjUVVgmNhzLwQxJbBlwZLpZhZo8")
 
-CACHE_TIME = int(environ.get('CACHE_TIME', 300))
+CACHE_TIME = int(environ.get('CACHE_TIME', 90))
 USE_CAPTION_FILTER = bool(environ.get('USE_CAPTION_FILTER', True))
 
 PICS = (environ.get('PICS', 'https://files.catbox.moe/dxe65o.jpg https://files.catbox.moe/lzx0e8.jpg https://files.catbox.moe/5xrc8u.jpg')).split() 
